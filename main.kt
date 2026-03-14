@@ -1,3 +1,14 @@
+/* A simple command-line task manager application in Kotlin */
+/* This application allows users to add, view, complete, and delete tasks. */
+/* The tasks are stored in memory using a mutable list. */
+/* Each task has a unique ID, a title, and a completion status. */
+""" A simple command-line task manager application in Kotlin
+    This application allows users to add, view, complete, and delete tasks.
+    The tasks are stored in memory using a mutable list.
+    Each task has a unique ID, a title, and a completion status.
+"""
+
+
 /* Task data class */
 
 data class Task(
